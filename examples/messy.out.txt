@@ -1,0 +1,10 @@
+9 difference(s): 8 changed, 1 added, 0 removed
+  header: changed: IssueDate: 2026-11-02 -> 2026-11-03
+  header: changed: customer: Blue Harbor Trading GmbH -> Blue Harbour Trading GmbH
+  total: changed: TaxAmount: 21.00 -> 29.40
+  total: changed: LineExtensionAmount: 100.00 -> 140.00
+  total: changed: TaxExclusiveAmount: 100.00 -> 140.00
+  total: changed: TaxInclusiveAmount: 121.00 -> 169.40
+  total: changed: PayableAmount: 121.00 -> 169.40
+  line: changed: 1 (WIDGET-A): quantity 10 -> 12; line amount 100.00 -> 120.00
+  line: added: 2 (PACKING): present only on the right
